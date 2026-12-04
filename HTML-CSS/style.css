@@ -1,0 +1,86 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html, body {
+    margin: 0;
+    min-height: 100%;
+    font-family: arial;
+    font-size: 15px;
+}
+
+.pagina-inicial {
+    background-image: url(https://images3.alphacoders.com/135/thumb-1920-1354394.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.segunda-pagina {
+background-image: url(https://images8.alphacoders.com/108/thumb-1920-1081458.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.pagina-inicial h1 {
+    color: #a85c9b;
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.segunda-pagina h1 {
+    color: #ff8a3d;
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.paragrafo-1 {
+    margin: 20px;
+    font-size: 20px;
+    color: #fff1d6;
+    font-family: cormorant Garamond;
+}
+
+.paragrafo-2 {
+    margin: 20px;
+    font-size: 35px;
+    color: #fff1d6;
+    font-family: cormorant Garamond ;
+}
+
+.paragrafo-3 {
+    margin: 20px;
+    font-size: 20px;
+    color: #e6e9ff;
+    font-family: bebus neue;
+}
+
+.paragrafo-4 {
+    margin: 20px;
+    font-size: 35px;
+    color: #e6e9ff;
+    font-family: bebus neue;
+}
+
+
+a{
+    display: block;
+    color: rgb(5, 0, 0);
+    text-decoration: none;
+    margin: 5px;
+    text-align: center;
+    color:  rgb(2, 0, 0);
+}
+
+button{
+    display: block;
+    margin: 20px auto;
+}
