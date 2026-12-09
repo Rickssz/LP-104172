@@ -6,15 +6,29 @@
     <title>Sobre</title>
     <link rel="stylesheet" href="../static/style.css">
 </head>
-<body>
-    <h1>Sobre nós</h1>
+<body class="body-sobre">
+    <!-- CABEÇALHO DA PáGINA-->
+    <header>
+        <nav>
+            <!-- BARRA DE NAVEGAÇÃO-->
+            <a href="/">Home</a>
+            <a href="/produtos">Produtos</a>
+            <a href="/servicos">Serviços</a>
+            <a href="/sobre">Sobre</a>
+        </nav>
+    </header>
+    
 
-    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. At pariatur placeat aliquam ipsa. Quibusdam corporis natus, error ut asperiores placeat architecto at iste dolor, unde doloremque numquam magnam earum soluta.</p>
+    <!-- CONTEÚDO DA PÁGINA -->
+    <div>
+        <h1>Sobre nós</h1>
 
-    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima unde fuga eius aperiam iste explicabo laborum eveniet recusandae assumenda, hic neque amet ducimus blanditiis. Nesciunt totam tempore exercitationem. Laborum, sequi et. Consequuntur accusamus ipsum quibusdam consectetur hic sunt laboriosam officia.</p>
+        <p>Somos uma empresa que busca cuidar do seu pet.</p>
 
-    </button>
-        <a href="{{url_for('home')}}">voltar</a>
-    </button>
+        <img src="../static/assets/sobre.jpg" alt="Sobre">
+    </div>
+    <footer>
+        <P>&copy; {{ anoAtual }} - Todos os direitos reservados</P>
+    </footer>
 </body>
 </html>
